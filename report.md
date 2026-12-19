@@ -8,15 +8,15 @@
 
 **Project Title:** Reader-Writer Problem (System Call)
 
-**Student Name:** [Abdul Muqeet]
+**Student Name:** Abdul Muqeet
 
-**Registration Number:** [2024016]
+**Registration Number:** 2024016
 
 **Team Members:** Individual Project
 
-**Instructor:** [Safia Baloch]
+**Instructor:** Safia Baloch
 
-**Submission Date:** December 2026
+**Submission Date:** 20th December 2026
 
 ---
 
